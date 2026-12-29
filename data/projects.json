@@ -1,0 +1,46 @@
+[
+  {
+    "id": "proj-nova-core",
+    "title": "NOVA AI Assistant",
+    "description": "Full-stack personal AI assistant with real LLM integration, Web Speech voice interaction, study notes, and defensive cybersecurity guidance.",
+    "category": "AI & Web App",
+    "status": "In Progress",
+    "progress": 85,
+    "tags": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Node.js",
+      "Express"
+    ],
+    "updatedAt": "2026-12-28T08:00:00.000Z"
+  },
+  {
+    "id": "proj-cyber-checklist",
+    "title": "Campus Cyber Hygiene Guide",
+    "description": "Interactive student awareness guide covering phishing detection, password managers, MFA setup, and safe public Wi-Fi habits.",
+    "category": "Cyber Security",
+    "status": "Completed",
+    "progress": 100,
+    "tags": [
+      "Security",
+      "MFA",
+      "Documentation"
+    ],
+    "updatedAt": "2026-12-22T10:30:00.000Z"
+  },
+  {
+    "id": "proj-dsa-notes",
+    "title": "DSA Final-Year Revision Pack",
+    "description": "Structured study notes and Python/Java code templates for trees, graphs, dynamic programming, and time-complexity analysis.",
+    "category": "Study Notes",
+    "status": "Planning",
+    "progress": 40,
+    "tags": [
+      "Python",
+      "Java",
+      "Algorithms"
+    ],
+    "updatedAt": "2026-12-18T14:15:00.000Z"
+  }
+]
