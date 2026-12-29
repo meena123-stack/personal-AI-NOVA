@@ -1,0 +1,173 @@
+/* =========================================================
+   NOVA AI — Design System Tokens
+   Dark navy, charcoal, crisp white & subtle purple accents
+   ========================================================= */
+
+:root {
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Core Dark Navy Palette */
+  --bg-base: #070a14;
+  --bg-deep: #0b0f1f;
+  --bg-sidebar: rgba(11, 15, 31, 0.88);
+  --bg-topbar: rgba(11, 15, 31, 0.62);
+
+  /* Glass Surfaces */
+  --surface-1: rgba(17, 23, 44, 0.68);
+  --surface-2: rgba(23, 30, 56, 0.78);
+  --surface-3: rgba(31, 39, 71, 0.85);
+  --surface-input: rgba(12, 16, 33, 0.82);
+
+  /* Borders */
+  --border-subtle: rgba(160, 174, 224, 0.11);
+  --border-medium: rgba(160, 174, 224, 0.2);
+  --border-accent: rgba(139, 108, 255, 0.34);
+
+  /* Typography */
+  --text-primary: #f3f5fc;
+  --text-secondary: #a7b1cf;
+  --text-muted: #707c9e;
+
+  /* Subtle Purple Accents (restrained, no neon) */
+  --accent: #7a5af8;
+  --accent-strong: #6746ee;
+  --accent-soft: #9e88ff;
+  --accent-dim: rgba(122, 90, 248, 0.16);
+  --accent-gradient: linear-gradient(135deg, #6545ea 0%, #8668fb 100%);
+  --accent-glow: 0 10px 28px -10px rgba(103, 70, 238, 0.55);
+
+  /* Semantic Status */
+  --ok: #34d399;
+  --ok-dim: rgba(52, 211, 153, 0.14);
+  --warn: #fbbf24;
+  --warn-dim: rgba(251, 191, 36, 0.14);
+  --err: #f87171;
+  --err-dim: rgba(248, 113, 113, 0.14);
+  --info: #78a6ff;
+  --info-dim: rgba(120, 166, 255, 0.14);
+
+  /* Layout Metrics */
+  --sidebar-w: 248px;
+  --topbar-h: 68px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 22px;
+  --radius-pill: 999px;
+
+  /* Effects */
+  --blur: blur(18px);
+  --shadow-card: 0 16px 40px -24px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --shadow-elevated: 0 22px 50px -20px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 160ms var(--ease);
+  --t-med: 260ms var(--ease);
+}
+
+/* Optional alternate dark surface theme: Slate Charcoal */
+:root[data-theme='charcoal'] {
+  --bg-base: #0d0f14;
+  --bg-deep: #13161d;
+  --bg-sidebar: rgba(19, 22, 29, 0.9);
+  --bg-topbar: rgba(19, 22, 29, 0.68);
+  --surface-1: rgba(27, 31, 40, 0.74);
+  --surface-2: rgba(34, 39, 50, 0.82);
+  --surface-3: rgba(43, 49, 63, 0.88);
+  --surface-input: rgba(17, 20, 26, 0.86);
+  --border-subtle: rgba(203, 213, 225, 0.1);
+  --border-accent: rgba(155, 130, 255, 0.3);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Refined ambient backdrop */
+body::before,
+body::after {
+  content: '';
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+  border-radius: 50%;
+  filter: blur(110px);
+}
+
+body::before {
+  width: 560px;
+  height: 560px;
+  top: -180px;
+  right: -140px;
+  background: rgba(103, 70, 238, 0.16);
+}
+
+body::after {
+  width: 480px;
+  height: 480px;
+  bottom: -200px;
+  left: 160px;
+  background: rgba(52, 92, 184, 0.1);
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: var(--accent-soft);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 214, 0.22);
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 214, 0.36);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
